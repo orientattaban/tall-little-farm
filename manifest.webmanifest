@@ -1,0 +1,9 @@
+{
+  "name": "Tall Little Farm", "short_name": "Tall Farm", "description": "Feed one family from six small beds by growing up, not out.",
+  "start_url": "./index.html", "scope": "./", "display": "standalone", "orientation": "portrait", "background_color": "#99d8f8", "theme_color": "#3f2631", "lang": "en", "categories": ["games"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
